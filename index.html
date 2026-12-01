@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#273d35">
+
+    <meta name="description"
+        content="Onde a Lua Floresce — Um conto de amor de Melina e Diana.">
+
+    <title>Onde a Lua Floresce — Melina & Diana</title>
+
+    <!-- ÍCONE DO LIVRO -->
+
+    <link rel="icon"
+        type="image/png"
+        href="./images/favicon.png">
+
+    <link rel="apple-touch-icon"
+        href="./images/favicon.png">
+
+    <!-- ESTILOS -->
+
+    <link rel="stylesheet" href="./css/style.css">
+
+    <link rel="stylesheet" href="./css/capa.css">
+
+    <!-- SCRIPTS -->
+
+    <script src="./js/historia.js" defer></script>
+
+    <script src="./js/script.js" defer></script>
+
+</head>
+
+<body>
+
+    <div class="shell">
+
+        <header class="top">
+
+            <div class="brand">
+
+                <svg width="33" height="33"
+                    viewBox="0 0 40 40"
+                    fill="none"
+                    aria-hidden="true">
+
+                    <path
+                        d="M28 4A17 17 0 1 0 36 29 15 15 0 0 1 28 4Z"
+                        stroke="currentColor"
+                        stroke-width="1.4"/>
+
+                    <path
+                        d="M22 33Q18 23 8 19M18 27Q12 27 8 23M22 33Q27 23 31 20"
+                        stroke="currentColor"
+                        stroke-width="1.1"/>
+
+                </svg>
+
+                <div>
+
+                    <strong>
+                        Onde a Lua Floresce
+                    </strong>
+
+                    <div class="eyebrow">
+                        Melina &amp; Diana
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="tools">
+
+                <button class="tool" id="smaller"
+                    aria-label="Diminuir texto">
+                    A−
+                </button>
+
+                <button class="tool" id="larger"
+                    aria-label="Aumentar texto">
+                    A+
+                </button>
+
+            </div>
+
+        </header>
+
+        <main class="stage">
+
+            <div class="book">
+
+                <article id="paper"
+                    class="paper"
+                    tabindex="0">
+
+                    <p style="padding: 24px;">
+                        Carregando o livro...
+                    </p>
+
+                </article>
+
+            </div>
+
+        </main>
+
+        <nav class="controls">
+
+            <button class="nav" id="prev">
+                ← Anterior
+            </button>
+
+            <div class="center">
+
+                <label id="counter"
+                    for="jump"
+                    aria-live="polite">
+
+                    Página 1 de 12
+
+                </label>
+
+                <select id="jump"
+                    aria-label="Escolher página">
+                </select>
+
+            </div>
+
+            <button class="nav" id="next">
+                Próxima →
+            </button>
+
+        </nav>
+
+        <div class="progress">
+            <span id="progress"></span>
+        </div>
+
+        <p class="hint">
+
+            Deslize para os lados ou use as setas do teclado.
+            Role para ler toda a página.
+
+        </p>
+
+        <noscript>
+
+            Ative o JavaScript para conseguir ler o livro.
+
+        </noscript>
+
+    </div>
+
+</body>
+</html>
